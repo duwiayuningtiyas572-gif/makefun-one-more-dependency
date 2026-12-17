@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the one-line entry to the make.fun output directory."""
+"""Write the one-line entry to the make.fun output directory.
+
+Entry: The Deleter Deletes Itself (140 characters, gate 1-200).
+"""
 import os
 from pathlib import Path
 
